@@ -13,7 +13,7 @@ Full Stack developer based in Accra, Ghana. I build clean, easy-to-use interface
 
 **Backend**
 <br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase" />
+<img src="https://skillicons.dev/icons?i=nodejs,python,express,mongodb,postgres,firebase" />
 
 **Mobile**
 <br>
