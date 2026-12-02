@@ -1,4 +1,4 @@
-<img src="salut.jpeg" width="100%" alt="Banner">
+<img src="me.png" width="100%" alt="Banner">
 
 ### Hi, I'm Priscilla 👋
 Full Stack developer based in Accra, Ghana. I build clean, easy-to-use interfaces with React and Flutter.
