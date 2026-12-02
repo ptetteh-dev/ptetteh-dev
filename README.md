@@ -6,4 +6,19 @@ Full Stack developer based in Accra, Ghana. I build clean, easy-to-use interface
 🔗 [Portfolio](https://ptetteh-dev.github.io/My-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/priscillatetteh26/)
 
 ### Tech stack
-<img src="https://skillicons.dev/icons?i=html,css,js,react,flutter,git,figma" />
+
+**Frontend**
+<br>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" />
+
+**Backend**
+<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase" />
+
+**Mobile**
+<br>
+<img src="https://skillicons.dev/icons?i=dart,flutter" />
+
+**Tools**
+<br>
+<img src="https://skillicons.dev/icons?i=git,github,figma,vercel" />
